@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CalmZone – Meditation &amp; Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<!-- ========== HOME PAGE ========== -->
+<div id="view-home">
+<header class="navbar">
+    <a href="#home" class="logo">🪷 CalmZone</a>
+    <nav>
+      <a href="#practice">Practice</a>
+      <a href="#quotes">Quotes</a>
+      <a href="#register" class="btn btn-small">Register</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Breathe in. Slow down. Be here.</h1>
+    <p>A quiet corner of the internet for meditation, mindfulness and everyday wellness.</p>
+    <div class="hero-actions">
+      <a href="#register" class="btn">Register</a>
+      <a href="#practice" class="btn btn-ghost">Start Practising</a>
+    </div>
+    <div class="breathe" aria-hidden="true"><span id="breathText">Breathe</span></div>
+  </section>
+
+  <main>
+    <section id="practice" class="card-section">
+      <h2>Meditation Practice</h2>
+      <div class="grid">
+        <article class="card card-lavender">
+          <h3>🎧 Calming Music</h3>
+          <p>Close your eyes and let the soft tones guide your breath.</p>
+          <audio id="meditationAudio" controls loop preload="none">
+            Your browser does not support the audio tag.
+          </audio>
+        </article>
+
+        <article class="card card-peach">
+          <h3>🎬 Guided Video</h3>
+          <p>Follow along with a short relaxation video.</p>
+          <!-- Replace this source with your own meditation video, e.g. media/meditation.mp4 -->
+          <video controls preload="none">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </article>
+      </div>
+    </section>
+
+    <section id="quotes" class="card-section">
+      <h2>Quote of the Moment</h2>
+      <div class="quote-box">
+        <p id="quoteText">“Peace comes from within. Do not seek it without.”</p>
+        <p id="quoteAuthor">— Buddha</p>
+        <button id="newQuoteBtn" class="btn">✨ New Quote</button>
+      </div>
+    </section>
+
+    <section class="card-section cta">
+      <h2>Ready to begin your journey?</h2>
+      <p>Create a free account and get a daily reminder to pause and breathe.</p>
+      <a href="#register" class="btn">Register Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 CalmZone · Made with 💜 for a calmer mind</p>
+  </footer>
+</div>
+
+<!-- ========== REGISTRATION PAGE (opens when Register is clicked) ========== -->
+<div id="view-register" hidden>
+<header class="navbar">
+    <a href="#home" class="logo">🪷 CalmZone</a>
+    <nav><a href="#home">← Back to Home</a></nav>
+  </header>
+
+  <main class="form-wrap">
+    <form id="registerForm" class="form-card" novalidate>
+      <h1>Join CalmZone</h1>
+      <p class="sub">Create your free account in a minute.</p>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Your name" required>
+      <small class="error" id="nameError"></small>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com" required>
+      <small class="error" id="emailError"></small>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="At least 6 characters" required>
+      <small class="error" id="passwordError"></small>
+
+      <label for="goal">Your wellness goal</label>
+      <select id="goal">
+        <option value="Reduce stress">Reduce stress</option>
+        <option value="Sleep better">Sleep better</option>
+        <option value="Improve focus">Improve focus</option>
+        <option value="Build a daily habit">Build a daily habit</option>
+      </select>
+
+      <label class="check">
+        <input type="checkbox" id="agree"> I agree to receive a daily calm reminder
+      </label>
+      <small class="error" id="agreeError"></small>
+
+      <button type="submit" class="btn btn-full">Create Account</button>
+      <p id="successMsg" class="success" hidden></p>
+    </form>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
